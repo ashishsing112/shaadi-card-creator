@@ -88,10 +88,12 @@ Once installed, just ask in plain language. The skill loads automatically:
 ## Repository Structure
 
 ```
-shaadi-card-creator/
-├── SKILL.md                  # Skill definition and step-by-step instructions
-└── references/
-    └── example-suite.md      # Fully worked example suite
+├── README.md
+├── LICENSE
+└── shaadi-card-creator/
+    ├── SKILL.md              # Skill definition and step-by-step instructions
+    └── references/
+        └── example-suite.md  # Fully worked example suite
 ```
 
 ## FAQ
@@ -110,6 +112,10 @@ Yes. Upload the PDF and the skill extracts names, events, dates, and venues, the
 
 **Can I use a different art style?**
 Yes. The default is a royal Indian miniature oil-painting style, but you can ask for photorealistic, watercolor, flat vector, or any other look; it is then locked across all slides.
+
+## License
+
+Released under the [MIT License](LICENSE). Free to use, modify, and share.
 
 ## Keywords
 
